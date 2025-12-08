@@ -1,3 +1,5 @@
+// Acknowledgment: The assistance of generative AI tools were utilized when needed to assist in writing and refining portions of the following code.
+
 // frontend/src/pages/Summary.jsx
 import React, { useEffect, useState } from 'react';
 import Navbar from '../components/NavBar';
@@ -61,19 +63,23 @@ useEffect(() => {
                   <YAxis />
                   <Tooltip />
                   <Legend />
-                  <Bar dataKey="value" name="Impact (0–100)" />
+                  <Bar dataKey="value" name="Popularity Score (1-100)" />
                 </BarChart>
               </ResponsiveContainer>
             </section>
 
             <section style={{ marginTop: '1rem' }}>
               <p>
-                This bar chart shows the perceived impact (0–100) of ten health-care innovations identified by Deloitte. 
+                The source of the chart above is from Delotte's article: Top 10 health care innovations.
+                This article delves into innovations such as AI and VR.
+                Other inventions include Next-Generation Sequencing, 3D-printed devices, immunotherapy, and biosensors/trackers.
+                Beyond those inventions, there is also mention of telehealth, conveniant care, social media, and point-of-care diagonostics. 
+                Each of these inventions have a different popularity score based on public approval and reception. 
               </p>
               <p>
                 <strong>Source:</strong>{' '}
-                <a href="https://www2.deloitte.com/us/en/pages/life-sciences-and-health-care/articles/top-health-care-innovations.html" target="_blank" rel="noopener noreferrer">
-                  Deloitte — Top 10 Health Care Innovations
+                <a href="https://www.deloitte.com/us/en/Industries/life-sciences-health-care/articles/top-10-health-care-innovations.html/" target="_blank" rel="noopener noreferrer">
+                  Top 10 health care innovations
                 </a>
               </p>
             </section>

@@ -1,3 +1,4 @@
+// Acknowledgment: The assistance of generative AI tools were utilized when needed to assist in writing and refining portions of the following code.
 // src/App.js
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';

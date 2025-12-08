@@ -1,3 +1,5 @@
+// Acknowledgment: The assistance of generative AI tools were utilized when needed to assist in writing and refining portions of the following code.
+
 import React from "react";
 import { Link, useNavigate } from "react-router-dom";
 

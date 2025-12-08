@@ -1,3 +1,5 @@
+// Acknowledgment: The assistance of generative AI tools were utilized when needed to assist in writing and refining portions of the following code.
+
 // routes/auth.js
 const express = require("express");
 const jwt = require("jsonwebtoken");

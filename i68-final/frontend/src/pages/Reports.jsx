@@ -1,3 +1,5 @@
+// Acknowledgment: The assistance of generative AI tools were utilized when needed to assist in writing and refining portions of the following code.
+
 // frontend/src/pages/Reports.js
 import React, { useEffect, useState } from 'react';
 import axios from 'axios';
@@ -50,23 +52,28 @@ export default function Reports() {
                   <YAxis />
                   <Tooltip />
                   <Legend />
-                  <Bar dataKey="value" name="Adoption readiness (%)" />
+                  <Bar dataKey="value" name="Bi-Annual Investment (Billions)" />
                 </BarChart>
               </ResponsiveContainer>
             </section>
 
             <section style={{ marginTop: '1rem' }}>
               <p>
-                This bar chart shows a hypothetical estimate of adoption readiness (%) among leaders for each of the top ten innovations. Values are illustrative and intended to reflect relative readiness levels from the Deloitte report's perspective.
+                The source of the bar chart above is from the article "7 ways AI is transforming healthcare." 
+                This article talks about how AI can interpret brain scans. 
+                Additionally, AI can spot more bone fractures than humans can. 
+                Assessing ambulance needs with AI and Detecting early signs of more than 1,000 diseases are also use cases of AI. 
+                Finally, Clinical chatbots to guide healthcare decisions. 
+                The bar chart above focuses on the annual private investment into AI over the years. 
               </p>
               <p>
                 <strong>Source:</strong>{' '}
                 <a
-                  href="https://www2.deloitte.com/us/en/pages/life-sciences-and-health-care/articles/top-health-care-innovations.html"
+                  href="https://www.weforum.org/stories/2025/08/ai-transforming-global-health/"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Deloitte — Top 10 Health Care Innovations
+                  7 ways AI is transforming healthcare
                 </a>
               </p>
             </section>

@@ -1,4 +1,6 @@
 // server.js
+// Acknowledgment: The assistance of generative AI tools were utilized when needed to assist in writing and refining portions of the following code.
+
 require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
